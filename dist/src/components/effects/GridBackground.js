@@ -1,0 +1,1 @@
+export function gridBackground() { return '<div class="grid-horizon" aria-hidden="true"><div class="grid-plane"></div></div><div class="floating-hud" aria-hidden="true"><span>NODE_07 ONLINE</span><span>LOGIC 14%</span><span>COMMON SENSE OFFLINE</span></div>'; }
